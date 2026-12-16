@@ -34,7 +34,7 @@ classifiers = [
 Repository = "https://github.com/carlosplanchon/vtclear.git"
 
 [dependency-groups]
-dev = ["pytest>=8", "mypy>=1.11"]
+dev = ["pytest>=9.0.3", "mypy>=1.11"]
 
 [tool.setuptools]
 packages = ["vtclear"]
